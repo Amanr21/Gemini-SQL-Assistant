@@ -1,0 +1,9 @@
+first_name,last_name,email,phone_number,hire_date,job_title,department,salary
+John,Doe,john.doe@example.com,1234567890,2020-05-10,Software Engineer,IT,65000
+Emma,Smith,emma.smith@example.com,9876543210,2021-03-15,HR Manager,HR,75000
+Liam,Johnson,liam.johnson@example.com,5551234567,2019-08-20,Data Analyst,Data,60000
+Olivia,Brown,olivia.brown@example.com,4449876543,2022-01-05,Product Manager,Product,90000
+Noah,Williams,noah.williams@example.com,3332221111,2020-11-11,System Admin,IT,70000
+Ava,Davis,ava.davis@example.com,8887776666,2021-07-25,UX Designer,Design,68000
+Ethan,Miller,ethan.miller@example.com,2223334444,2018-09-14,DevOps Engineer,IT,72000
+Sophia,Wilson,sophia.wilson@example.com,1112223333,2022-02-28,QA Tester,QA,58000
